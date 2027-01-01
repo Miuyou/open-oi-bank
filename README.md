@@ -1,6 +1,6 @@
 # OI 开放训练题库
 
-[在线查题](https://miuyou.github.io/open-oi-bank/) · [下载离线版](https://github.com/Miuyou/open-oi-bank/releases/latest/download/index.html) · [待补清单](https://miuyou.github.io/open-oi-bank/#/gaps) · [建议与投稿](CONTRIBUTING.md)
+[在线查题](https://miuyou.github.io/open-oi-bank/) · [下载离线版](https://github.com/Miuyou/open-oi-bank/releases/latest/download/index.html) · [待补清单](https://miuyou.github.io/open-oi-bank/#/gaps) · [建议与投稿](CONTRIBUTING.md) · QQ 交流群 **1140025608**
 
 按知识点循序渐进地练习信息学竞赛算法。可以从五个学习阶段中选一段开始，也可以展开知识树，直接找到想练的方法。
 
