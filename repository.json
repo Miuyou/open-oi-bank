@@ -93,7 +93,7 @@
     "web/vendor/katex/fonts/KaTeX_Typewriter-Regular.woff2": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
     "web/vendor/katex/katex.min.css": "0289a02cf451a44dd73add683a09644252363871ac11713a647b732cee8b1ee3",
     "web/vendor/katex/katex.min.js": "a29d2961d3146de5949d78ac7c1a9d93ae54955bad22a6db4fbe836e88e8bf48",
-    "web/view.html": "80c8f75964748be2e4bdd3237cd2a134599999d2018d3102f0a1abd6961905ed"
+    "web/view.html": "3bb5ca5eafe5c3884565c86643e8efef4108bf1d06e5b2735fbabcf1c13d3668"
   },
   "credit": "春待SpringWait",
   "licenses": {
