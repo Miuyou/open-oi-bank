@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- oi-bank-generated -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="%%CSP%%">
+<title>题库总览 · OI 开放题库</title>
+<style>%%KATEX_CSS%%</style>
+<style>%%STYLE%%</style>
+</head>
+<body>
+<button class="skip" data-act="skip">跳到正文</button>
+<header class="top">
+  <div class="wrap mast">
+    <button class="icon mobile" data-act="menu" aria-controls="side" aria-expanded="false" aria-label="打开目录" data-icon="menu"></button>
+    <a class="brand" href="#/" aria-label="OI 开放题库首页">
+      <svg viewBox="0 0 32 32" width="29" height="29" fill="currentColor" aria-hidden="true">
+        <path d="M1 5.5 14.7 10v17.5L1 23zm30 0L17.3 10v17.5L31 23zM7 1.8 16 5l9-3.2V5l-9 3-9-3Z"/>
+      </svg><span>OI 开放题库</span>
+    </a>
+    <span class="previewMark">春待SpringWait</span>
+    <button class="search" data-act="search" aria-label="搜索知识点、方法、题目或题号" aria-keyshortcuts="/">
+      <i data-icon="search"></i><span>搜索知识点、题目或题号</span><kbd>/</kbd>
+    </button>
+    <nav class="tools" aria-label="使用说明">
+      <button class="icon" data-act="help" data-icon="help" aria-label="使用说明" title="使用说明"></button>
+    </nav>
+  </div>
+  <nav class="wrap toplinks" aria-label="常用学科" id="subjects"></nav>
+  <nav class="wrap toplinks" aria-label="快速选题" id="shortcuts">
+    <a href="#/">总览</a><a href="#/stages">阶段</a><a href="#/subjects">学科</a>
+    <a href="#/algorithms">算法</a><a href="#/gaps">待补</a>
+  </nav>
+</header>
+<div id="shade" hidden data-act="menu"></div>
+<div class="wrap layout">
+  <aside id="side" aria-label="题库导航">
+    <nav class="navlinks" aria-label="选题与待补清单">
+      <a href="#/">题库总览</a>
+      <a href="#/stages">学习阶段</a>
+      <a href="#/algorithms">算法索引</a>
+      <a href="#/prelim">初赛基础</a>
+      <a href="#/gaps">待补清单</a>
+    </nav>
+    <div class="treelabel"><a href="#/subjects">知识树</a><button class="icon" data-act="fold" title="收起全部" aria-label="收起全部" data-icon="fold"></button></div>
+    <nav id="tree" aria-label="知识树"></nav>
+  </aside>
+  <main id="page" tabindex="-1"><p class="loading">正在读取题库…</p></main>
+  <nav id="toc" aria-label="本页目录" hidden></nav>
+</div>
+<dialog id="popup" aria-labelledby="modal-title"></dialog>
+<div id="toast" role="status" hidden></div>
+<noscript>打开题库需要在浏览器中启用 JavaScript。</noscript>
+<script id="distribution" type="application/json">%%DISTRIBUTION%%</script>
+<script id="metadata" type="application/octet-stream">%%INDEX%%</script>
+<script id="chapters" type="application/json">%%CHAPTERS%%</script>
+<!-- KaTeX 0.16.47
+%%KATEX_LICENSE%%
+-->
+%%SCRIPTS%%
+</body>
+</html>

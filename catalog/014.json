@@ -1,0 +1,29 @@
+{
+  "problems": [
+    {
+      "id": "Q014527",
+      "title": "抬高最低一项",
+      "primary_topic": "K1070",
+      "folder": "problems/014/Q014527",
+      "revision": 1,
+      "statement_sha256": "f6dba94f46a0454678ef11229ee4e25d23295ef43c9d3c35ff84759bc5949b43",
+      "editorial_sha256": "01912c667cb31ee127b60a3ad2204fe8ed3704855ec9842b01237a1f49175695",
+      "reference_sha256": "12846db45890a14bd3bcecea718f43524f450e517010a6abef59c1734f7719de",
+      "credit": "春待SpringWait",
+      "licenses": {
+        "content": "CC-BY-SA-4.0",
+        "code": "MIT"
+      },
+      "rights": "cleared",
+      "release": "self_test",
+      "hint": "固定下限，只有出现缺口时才选择覆盖当前点且右端最远的可用区间。用交换证明它不会增加所需区间总数。",
+      "core": "Q014527",
+      "key_step": "固定下限，只有出现缺口时才选择覆盖当前点且右端最远的可用区间。用交换证明它不会增加所需区间总数。",
+      "role": "core",
+      "same": false,
+      "prior": null,
+      "has_assessment": false,
+      "equivalent_to": []
+    }
+  ]
+}

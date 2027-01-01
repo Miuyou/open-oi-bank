@@ -1,0 +1,29 @@
+{
+  "problems": [
+    {
+      "id": "Q013297",
+      "title": "环上的初始余额",
+      "primary_topic": "K0110",
+      "folder": "problems/013/Q013297",
+      "revision": 1,
+      "statement_sha256": "4b8d78ff39b2c448f0b34656dd403e6e51da0e2c5e26946daefb1aeb1667df12",
+      "editorial_sha256": "36e4cf4efdf8903d3bb4a2ee0b473db34ea12bc20fd1c9bc1deb01f46ca46212",
+      "reference_sha256": "be1c2ee0b6976097677f13a7bc8b5c123baa39fdffa4e2118214ff8612bb87a7",
+      "credit": "春待SpringWait",
+      "licenses": {
+        "content": "CC-BY-SA-4.0",
+        "code": "MIT"
+      },
+      "rights": "cleared",
+      "release": "self_test",
+      "hint": "用剩余区间、上一步的方向和可换向次数确定小问题。先求领款后至少要留的余额，再把经过的边和本点费用加回来。",
+      "core": "Q013297",
+      "key_step": "用剩余区间、上一步的方向和可换向次数确定小问题。先求领款后至少要留的余额，再把经过的边和本点费用加回来。",
+      "role": "core",
+      "same": false,
+      "prior": null,
+      "has_assessment": false,
+      "equivalent_to": []
+    }
+  ]
+}

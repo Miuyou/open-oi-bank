@@ -1,0 +1,29 @@
+{
+  "problems": [
+    {
+      "id": "Q011434",
+      "title": "首次相等的步号",
+      "primary_topic": "K1038",
+      "folder": "problems/011/Q011434",
+      "revision": 1,
+      "statement_sha256": "0b821a8722f0e57c743f522180235559092ad10434cf052c86ac75ba26b5d896",
+      "editorial_sha256": "2d3766e8f8d5d94954882c4a99a6b808b56567818d66ead6f5b64cd539442b72",
+      "reference_sha256": "cc272dc871e7fadd31c09ea67a202d6a43ffc60c65fccc5294a8be7b29fb36a8",
+      "credit": "春待SpringWait",
+      "licenses": {
+        "content": "CC-BY-SA-4.0",
+        "code": "MIT"
+      },
+      "rights": "cleared",
+      "release": "self_test",
+      "hint": "枚举有序参数对。每对都从零开始，按更新前的大小决定改哪一项，再在更新后判断是否首次相等。",
+      "core": "Q011434",
+      "key_step": "枚举有序参数对。每对都从零开始，按更新前的大小决定改哪一项，再在更新后判断是否首次相等。",
+      "role": "core",
+      "same": false,
+      "prior": null,
+      "has_assessment": false,
+      "equivalent_to": []
+    }
+  ]
+}
