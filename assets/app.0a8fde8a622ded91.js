@@ -356,10 +356,17 @@ function stageTable(){
 }
 function homeTable(data){
   setTitle('题库总览');
+  const {quark,quark_code}=delivery.mirrors;
+  const packages=selfTest&&quark?
+    `<a href="${esc(quark)}" target="_blank" rel="noopener noreferrer" title="在夸克网盘按题号查找">评测数据</a>`+
+    (quark_code?`<span>提取码 <code>${esc(quark_code)}</code></span>`:''):'';
   page.innerHTML=`<div class="home">
     <h1>题库总览</h1>
     <p class="intro">共 ${fmt(data.total)} 道题，含 ${fmt(data.cores)} 道核心题和 ${fmt(data.variants)} 道变式。</p>
-    <div class="lineLinks">${link('prelim','初赛基础')}${link('algorithms','算法索引')}${link('gaps','待补清单')}${selfTest?link('license','许可与署名'):link('data',icon('download',15)+'数据下载')}</div>
+    <div class="lineLinks">
+      ${link('prelim','初赛基础')}${link('algorithms','算法索引')}${link('gaps','待补清单')}
+      ${selfTest?packages+link('license','许可与署名'):link('data',icon('download',15)+'数据下载')}
+    </div>
     <div class="section"><h2>学习阶段</h2></div>
     ${stageTable()}
     <p class="note">每组题只列入一个阶段。初赛相关的 ${fmt(data.archive)} 道题另存，可按题号或题名检索。</p>
@@ -1145,7 +1152,7 @@ async function actions(e){
   if(a){
     if(popup.open)popup.close();
     menu(false);
-    if(a.hash===location.hash){e.preventDefault();navigate();}
+    if(a.href===location.href){e.preventDefault();navigate();}
     return;
   }
   if(e.target===popup){
